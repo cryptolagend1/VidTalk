@@ -117,7 +117,3 @@ The application is fully responsive, ensuring a seamless experience across devic
 
 ## ⭐ **Like This Project? Support & Connect!**
 If you find this project useful, don’t forget to **⭐ Star** the repo!
-
-More about me:  
-💻 **Portfolio:** [@ayunarang](https://ayushinarang.vercel.app)  
-🔗 **LinkedIn:** [@ayushinarang](https://linkedin.com/in/ayushinarang)
