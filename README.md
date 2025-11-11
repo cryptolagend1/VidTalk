@@ -1,3 +1,4 @@
+
 # Vidtalk – Video Conferencing Application
 
 > Vidtalk is a video conferencing application built with the MERN stack. It leverages WebRTC and Socket.io for real-time communication, making it easy for users to connect and collaborate online.
